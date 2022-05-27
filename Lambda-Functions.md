@@ -11,6 +11,55 @@
 5. Reload your AWS page and you should see the files 
 
 
+### Object Example::
+
+#### Location
+``` json
+{
+ "Id": "15751bba-ff7a-4f12-b52c-9bf1db0ac5ab",
+ "About": "About String: Fitton Green Natural Area is a 308-acre recreation area near Corvallis, Oregon. It boasts three access points to its five mile long hiking trail. Dog-friendly and considered moderately challenging.\n\nVisit https://greenbeltlandtrust.org/conserving-land/fitton-green-natural-area/ for more information.",
+ "Address": "321 hard street",
+ "County": "Benton",
+ "CountyURL": "/benton",
+ "DisplayName": "Fitton Green",
+ "FireDanger": {
+  "LastUpdate": 1646868552,
+  "Level": "Low"
+ },
+ "Images": [
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-1.jpg",
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-2.jpg",
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-3.jpg",
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-5.jpg",
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-6.jpg",
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-7.jpg"
+ ],
+ "Latitude": 44.576171,
+ "LocationURL": "/benton/fitton-green/fitton-green-3",
+ "Longitude": -123.370791,
+ "ParkingLotName": "Fitton Green 3",
+ "ParkURL": "/benton/fitton-green",
+ "RecreationArea": "Fitton Green",
+ "TotalGeneral": 11,
+ "TotalHandicap": 0
+}
+```
+
+#### ParkingData
+``` json
+{
+ "Id": "434dbdf6-33bf-4630-88de-a4d49020b09f",
+ "ParkingLotId": "e3d3d8d8-e41c-4c00-a7f1-70da0c87cfdc",
+ "Confidence": 80,
+ "LastUpdate": 1645210697159,
+ "OpenGeneral": 11,
+ "OpenHandicap": -1,
+ "Temp": 46.08,
+ "UsedGeneral": 0,
+ "UsedHandicap": -1
+}
+```
+
 ### End Points
 
 ##### GET getLocationData
