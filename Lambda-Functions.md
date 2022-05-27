@@ -28,11 +28,7 @@
  },
  "Images": [
   "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-1.jpg",
-  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-2.jpg",
-  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-3.jpg",
-  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-5.jpg",
-  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-6.jpg",
-  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-7.jpg"
+  "https://kb4yg-website-images.s3.us-west-2.amazonaws.com/fitton-green/fitton-green-2.jpg"
  ],
  "Latitude": 44.576171,
  "LocationURL": "/benton/fitton-green/fitton-green-3",
