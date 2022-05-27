@@ -188,3 +188,7 @@ Currently get parking data takes in a parking lot ID and simply returns the park
 }
 ```
 
+putParkingData function
+
+PutParkingData is invoked by the MQTT rule when a message is received from the IoT hardware. It parses the message body and adds the appropriate data to the DynamoDB database.
+
