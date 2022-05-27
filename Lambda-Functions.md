@@ -13,7 +13,7 @@
 
 ### End Points
 
-#### GET getLocationData
+##### GET getLocationData
 ``` json
 {
   "path": "/",
@@ -44,62 +44,68 @@ Possible Argument types and their returns:
 Parking Lot name: Returns the recreation area, the About, and the images associated with that parking area in the following form
 ``` json
 {
-RecreationArea: “Recreation_Area_Name”,
-About: “Description_of_Recreation_Area”,
-Images: “List_of_Links_to_Images”,
-List : “List_of_Parking_Lots_with_given_Name”
+"RecreationArea": “Recreation_Area_Name”,
+"About": “Description_of_Recreation_Area”,
+"Images": “List_of_Links_to_Images”,
+"List" : “List_of_Parking_Lots_with_given_Name”
 }
 ```
 Recreation Area name: Returns almost the exact same as the parking lot name search but will a have a more full list of associated body items
 ```  json
 {
-RecreationArea: “Recreation_Area_Name”,
-About: “Description_of_Recreation_Area”,
-Images: “List_of_Links_to_Images”,
-List : “List_of_Parking_Lots_with_given_Name”
+"RecreationArea": “Recreation_Area_Name”,
+"About": “Description_of_Recreation_Area”,
+"Images": “List_of_Links_to_Images”,
+"List" : “List_of_Parking_Lots_with_given_Name”
 }
 ```
 county = “All”: Special command to return a list of all counties in the database. 
+
+``` json
+{"Counties" : List of County Names}
 ```
-{Counties : List of County Names}
-```
+
 county = County_Name : Returns all associated recreational areas and their associated parking lots. 
-```
+``` json
 {
-County: “County_Name”,
-Latitude: “Base_County_Latitude”,
-Longitude: “Base_County_Longitude”,
-List: List of Recreation_Area_Objects
+"County": “County_Name”,
+"Latitude": “Base_County_Latitude”,
+"Longitude": “Base_County_Longitude”,
+"List": List of Recreation_Area_Objects
 }
+```
+
 Recreation Area Object:
+``` json
 {
-Recreation_Area: “Recreation_Area_Name”,
-List: “List_of_Parking_Lot_Objects”
+"Recreation_Area": “Recreation_Area_Name”,
+"List": “List_of_Parking_Lot_Objects”
 }
 ```
 Parking Lot Object:
-```
+
+``` json
 {
-      FireDanger: “Fire_Danger_Object”,
-      Address: 'Address_of_Parking_Lot',
-      Longitude: “Longitude_Coordinates_of_Parking_Lot”,
-      County: 'County_Name”',
-      Latitude: “Longitude_Coordinates_of_Parking_Lot”,
-      ParkingLotName: “Name_of_Parking_Lot”,
-      DisplayName: 'Name_for_Website_Display',
-      TotalHandicap: “Number_of_Handicap_Spots”,
-      ParkURL: “url_of_Parking_Lot ”,
-      RecreationArea: 'Name_of_Recreation_Area',
-      TotalGeneral: “Number_of_General_Spots”,
-      CountyURL: 'URL_Extension_for_County',
-      About: 'Description_of_Recreation_Area',
-      Id: 'UUID',
-      Images: "List_of_images_of_recreation_Area”,
-      LocationURL: 'Url_of_Parking_Lot'
+      "FireDanger": “Fire_Danger_Object”,
+      "Address": 'Address_of_Parking_Lot',
+      "Longitude":“Longitude_Coordinates_of_Parking_Lot”,
+      "County": 'County_Name”',
+      "Latitude": “Longitude_Coordinates_of_Parking_Lot”,
+      "ParkingLotName": “Name_of_Parking_Lot”,
+      "DisplayName": 'Name_for_Website_Display',
+      "TotalHandicap": “Number_of_Handicap_Spots”,
+      "ParkURL": “url_of_Parking_Lot ”,
+      "RecreationArea": 'Name_of_Recreation_Area',
+      "TotalGeneral": “Number_of_General_Spots”,
+      "CountyURL": 'URL_Extension_for_County',
+      "About": 'Description_of_Recreation_Area',
+      "Id": 'UUID',
+      "Images": "List_of_images_of_recreation_Area”,
+      "LocationURL": 'Url_of_Parking_Lot'
 }
 ```
 getParkingData function
-```
+``` json
 {
   "path": "/",
   "httpMethod": "GET",
@@ -124,7 +130,7 @@ getParkingData function
 ```
 
 Currently get parking data takes in a parking lot ID and simply returns the parking lot data. The parking lot data structure can be seen below. 
-```
+``` json
 {
 "Temp": Temp_in_Fahrenheit,
 "OpenGeneral": Number_of_Spots_Open,
@@ -132,9 +138,8 @@ Currently get parking data takes in a parking lot ID and simply returns the park
 "ParkingLotId": “UUID_of_Parking_Lot”,
 "Id": “UUID_of_Data”,
 "UsedHandicap": “Number_of_Used_Handicap_Spots”,
-""LastUpdate": “Unix_time_of_Last_Update”,
+"LastUpdate": “Unix_time_of_Last_Update”,
 "UsedGeneral": Number_of_Used_Spots
 }
 ```
-
 
