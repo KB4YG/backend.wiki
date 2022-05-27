@@ -49,7 +49,7 @@ Images: “List_of_Links_to_Images”,
 List : “List_of_Parking_Lots_with_given_Name”
 }
 ```
-###Recreation Area name: Returns almost the exact same as the parking lot name search but will a have a more full list of associated body items
+Recreation Area name: Returns almost the exact same as the parking lot name search but will a have a more full list of associated body items
 ```
 {
 RecreationArea: “Recreation_Area_Name”,
