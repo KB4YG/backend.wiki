@@ -13,7 +13,7 @@
 
 ### End Points
 
-#### GET getLocationDatad
+#### GET getLocationData
 ``` json
 {
   "path": "/",
@@ -37,3 +37,4 @@
   "body": "{\"Location\":\"Fitton Green 1\"}"
 }
 ```
+
