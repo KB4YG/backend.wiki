@@ -42,7 +42,8 @@ Arguments go in the "queryStringParameters" section with a format of argument na
 Possible Argument types and their returns:
 
 Parking Lot name: Returns the recreation area, the About, and the images associated with that parking area in the following form
-```{
+``` json
+{
 RecreationArea: “Recreation_Area_Name”,
 About: “Description_of_Recreation_Area”,
 Images: “List_of_Links_to_Images”,
@@ -50,7 +51,7 @@ List : “List_of_Parking_Lots_with_given_Name”
 }
 ```
 Recreation Area name: Returns almost the exact same as the parking lot name search but will a have a more full list of associated body items
-```
+```  json
 {
 RecreationArea: “Recreation_Area_Name”,
 About: “Description_of_Recreation_Area”,
