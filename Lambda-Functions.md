@@ -11,7 +11,7 @@
 5. Reload your AWS page and you should see the files 
 
 
-### Object Example::
+### Object Example
 
 #### Location
 ``` json
